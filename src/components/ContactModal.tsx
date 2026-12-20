@@ -27,10 +27,20 @@ export const ContactModal: React.FC<ContactModalProps> = ({
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     setLoading(true);
+    const subject = `${formData.subject}${formData.company ? ` - ${formData.company}` : ''}`;
+    const body = [
+      `${isFr ? 'Nom' : 'Name'}: ${formData.name}`,
+      `${isFr ? 'Entreprise / Organisation' : 'Company / Organization'}: ${formData.company || '-'}`,
+      `${isFr ? 'Email' : 'Email'}: ${formData.email}`,
+      '',
+      formData.message,
+    ].join('\n');
+    const mailto = `mailto:miketambaw@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    window.location.href = mailto;
     setTimeout(() => {
       setLoading(false);
       setSubmitted(true);
-    }, 600);
+    }, 300);
   };
 
   const handleReset = () => {
@@ -74,12 +84,12 @@ export const ContactModal: React.FC<ContactModalProps> = ({
               id="contact-modal-title"
               className="text-2xl font-bold uppercase tracking-wide text-white mb-2"
             >
-              {isFr ? 'Message envoyé avec succès' : 'Message sent successfully'}
+              {isFr ? 'Email prêt à envoyer' : 'Email ready to send'}
             </h3>
             <p className="text-[#D7E2EA]/70 mb-6 max-w-md text-sm">
               {isFr
-                ? `Merci ${formData.name || ''} ! Je réponds très rapidement sous 24h pour échanger autour de votre projet ou opportunité d'alternance.`
-                : `Thank you ${formData.name || ''}! I usually respond within 24 hours to discuss apprenticeship opportunities or projects.`}
+                ? `Merci ${formData.name || ''} ! Votre application mail devrait s’être ouverte avec le message prêt à envoyer.`
+                : `Thank you ${formData.name || ''}! Your email application should have opened with the message ready to send.`}
             </p>
             <button
               type="button"
@@ -275,7 +285,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
                         : 'Sending...'
                       : isFr
                       ? 'Envoyer le message'
-                      : 'Send Message'}
+                      : 'Ouvrir mon application mail'}
                   </span>
                 </button>
               </div>

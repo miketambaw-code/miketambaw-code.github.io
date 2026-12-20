@@ -8,6 +8,7 @@ export interface ProjectItem {
   features: string[];
   sourceUrl?: string;
   demoUrl?: string;
+  documentUrl?: string;
   col1Img1: string;
   col1Img2: string;
   col2Img: string;
@@ -228,7 +229,7 @@ export const PORTFOLIO_DATA: Record<'fr' | 'en', PortfolioLocaleData> = {
             'Communication IoT sécurisée avec certificats SSL',
             'Programmation bas-niveau en C++ temps réel',
           ],
-          sourceUrl: 'https://github.com/miketambaw-code',
+          documentUrl: '/files/Chaine-d-acquisition-IoT-avec-Capteur-PT100.pdf',
           col1Img1:
             'https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?auto=format&fit=crop&w=1200&q=80',
           col1Img2:
@@ -249,7 +250,7 @@ export const PORTFOLIO_DATA: Record<'fr' | 'en', PortfolioLocaleData> = {
             'Architecture distribuée multi-lecteurs',
             'Journalisation sécurisée et visualisation en temps réel',
           ],
-          sourceUrl: 'https://github.com/miketambaw-code',
+          documentUrl: '/files/Controle-d-Acces-RFID-Securise.pdf',
           col1Img1:
             'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80',
           col1Img2:
@@ -270,7 +271,6 @@ export const PORTFOLIO_DATA: Record<'fr' | 'en', PortfolioLocaleData> = {
             'Règles de sécurité réseau et isolation',
             'Automatisation de sauvegardes et maintenance',
           ],
-          sourceUrl: 'https://github.com/miketambaw-code',
           col1Img1:
             'https://images.unsplash.com/photo-1607799279861-4dd421887fb3?auto=format&fit=crop&w=1200&q=80',
           col1Img2:
@@ -509,7 +509,7 @@ export const PORTFOLIO_DATA: Record<'fr' | 'en', PortfolioLocaleData> = {
             'Secure IoT telemetry with SSL certificates',
             'Low-level C++ real-time firmware',
           ],
-          sourceUrl: 'https://github.com/miketambaw-code',
+          documentUrl: '/files/Chaine-d-acquisition-IoT-avec-Capteur-PT100.pdf',
           col1Img1:
             'https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?auto=format&fit=crop&w=1200&q=80',
           col1Img2:
@@ -530,7 +530,7 @@ export const PORTFOLIO_DATA: Record<'fr' | 'en', PortfolioLocaleData> = {
             'Multi-reader network architecture',
             'Secure event logging and live visualization',
           ],
-          sourceUrl: 'https://github.com/miketambaw-code',
+          documentUrl: '/files/Controle-d-Acces-RFID-Securise.pdf',
           col1Img1:
             'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80',
           col1Img2:
@@ -551,7 +551,6 @@ export const PORTFOLIO_DATA: Record<'fr' | 'en', PortfolioLocaleData> = {
             'Network security policies and isolation',
             'Automated maintenance scripts',
           ],
-          sourceUrl: 'https://github.com/miketambaw-code',
           col1Img1:
             'https://images.unsplash.com/photo-1607799279861-4dd421887fb3?auto=format&fit=crop&w=1200&q=80',
           col1Img2:

@@ -1,5 +1,5 @@
 import React from 'react';
-import { X, ExternalLink, Github, Cpu, Layers, CheckCircle } from 'lucide-react';
+import { X, ExternalLink, Github, Cpu, Layers, CheckCircle, Download } from 'lucide-react';
 import { ProjectItem } from '../data/portfolioData';
 
 interface ProjectModalProps {
@@ -131,6 +131,17 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({
               >
                 <Github className="w-4 h-4" />
                 <span>Dépôt GitHub</span>
+              </a>
+            )}
+            {project.documentUrl && (
+              <a
+                href={project.documentUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-400 hover:text-emerald-300 transition-colors uppercase tracking-wider"
+              >
+                <Download className="w-4 h-4" />
+                <span>Documentation PDF</span>
               </a>
             )}
           </div>
